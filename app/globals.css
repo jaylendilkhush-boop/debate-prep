@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(201, 138, 43, 0.12), transparent),
+    #f5f1e6;
+  color: #15110c;
+  min-height: 100vh;
+}
+
+/* The "read" (highlighted) portion of a card body, debate-style. */
+.card-highlight {
+  background: rgba(201, 138, 43, 0.38);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.card-body {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #3a342b;
+}
+
+textarea,
+input,
+select {
+  font-family: inherit;
+}
